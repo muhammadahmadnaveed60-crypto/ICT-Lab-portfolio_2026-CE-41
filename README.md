@@ -1,12 +1,13 @@
  ICT-Lab-portfolio\_2026-CE-41
 
-My MS word, Excel, and Snap! lab tasks for Aict.
+My MS word, Excel,and snap! lab tasks for Aict.
 
  # AICT Lab Portfolio (2026)
 **Student Name:** Muhammad Ahmad  
 **Registration No:** 2026-CE-41  
 **Course:** Applications of Information & Communication Technologies (CMPE-113L)  
-**Department:** Computer Engineering, UET Lahore  
+**Department:** Computer Engineering,UET Lahore
+ 
 
 This repository organizes My AICT laboratory assignments into categorized folders, showcasing practical work in document processing,spreadsheet analysis, and visual block-based programming.
 
