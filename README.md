@@ -8,7 +8,7 @@ My MS word, Excel, and Snap! lab tasks for Aict.
 **Course:** Applications of Information & Communication Technologies (CMPE-113L)  
 **Department:** Computer Engineering, UET Lahore  
 
-This repository organizes my AICT laboratory assignments into categorized folders, showcasing practical work in document processing, spreadsheet analysis, and visual block-based programming.
+This repository organizes My AICT laboratory assignments into categorized folders, showcasing practical work in document processing,spreadsheet analysis, and visual block-based programming.
 
 ---
 
